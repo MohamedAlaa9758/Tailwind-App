@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme{
+    --color-greenVip:#1ABC9C;
+    --color-layer:#1abc9c79;
+    --color-blueVip:#2C3E50;
+}
+@utility btn {
+    @apply bg-greenVip text-white p-2 uppercase rounded-lg cursor-pointer;
+}
