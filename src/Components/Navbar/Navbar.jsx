@@ -12,14 +12,29 @@ export default function Navbar() {
           </h2>
           <div>
             <ul className="hidden lg:flex gap-10  ">
-              <li >
-                <NavLink to={"/about"}  className={({ isActive }) => isActive ? 'btn' : ''}>About</NavLink>
+              <li>
+                <NavLink
+                  to={"/about"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  About
+                </NavLink>
               </li>
               <li>
-                <NavLink to={"/portfolio"} className={({ isActive }) => isActive ? 'btn' : ''} >Portfolio</NavLink>
+                <NavLink
+                  to={"/portfolio"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  Portfolio
+                </NavLink>
               </li>
               <li>
-                <NavLink to={"/contact"} className={({ isActive }) => isActive ? 'btn' : ''}>Contact</NavLink>
+                <NavLink
+                  to={"/contact"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  Contact
+                </NavLink>
               </li>
             </ul>
             <div onClick={() => setOpen(!open)}>
@@ -42,15 +57,30 @@ export default function Navbar() {
         </div>
         {open ? (
           <div>
-            <ul className="space-y-5 mt-4 transition-all duration-1000">
+            <ul className="space-y-5 mt-4 lg:hidden transition-all duration-1000">
               <li className="focus:bg-greenVip ">
-                <NavLink to={"/about"}>About</NavLink>
+                <NavLink
+                  to={"/about"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  About
+                </NavLink>
               </li>
               <li className="focus:bg-greenVip">
-                <NavLink to={"/portfolio"}>Portfolio</NavLink>
+                <NavLink
+                  to={"/portfolio"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  Portfolio
+                </NavLink>
               </li>
               <li className="focus:bg-greenVip">
-                <NavLink to={"/contact"}>Contact</NavLink>
+                <NavLink
+                  to={"/contact"}
+                  className={({ isActive }) => (isActive ? "btn" : "")}
+                >
+                  Contact
+                </NavLink>
               </li>
             </ul>
           </div>
